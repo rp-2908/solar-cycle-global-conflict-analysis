@@ -1,0 +1,42 @@
+# Data files (Important - do NOT upload your combined dataset)
+*.csv
+*.xlsx
+*.xls
+data/
+dataset/
+*.zip
+
+# Jupyter/Colab temporary files
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large output files
+*.png
+*.jpg
+*.jpeg
+*.pdf
+# (Uncomment if you want to ignore images)
+# images/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
