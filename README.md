@@ -33,8 +33,8 @@ This project is heavily inspired by the research paper:
 ## 📁 Project Structure
 ├── Solar_Cycle_Global_Conflict_Analysis.ipynb
 ├── README.md
-├── .gitignore
-└── images/ (correlation plots, forecasts, feature importance)
+└── .gitignore
+ 
 
 
 ## 🚀 Key Learnings
