@@ -2,19 +2,17 @@
 
 **Heliobiology + Economics + Machine Learning**
 
-An interdisciplinary project that investigates whether the ~11-year solar cycle (sunspot activity) correlates with global conflicts, while accounting for economic growth as a stabilizing factor.
+An interdisciplinary project exploring the relationship between the ~11-year solar cycle (sunspot activity), global economic growth, and interstate conflicts over 200+ years.
 
 ## 📋 Project Overview
-- **Time Period**: 1820–2025 (200+ years)
-- **Data Sources**: Sunspot numbers (SIDC), Global GDP (Maddison Project), Interstate Wars (Correlates of War)
-- **Objective**: Explore non-linear relationships using Machine Learning and test the "Heliobiology" hypothesis
-- **Model**: Random Forest Regressor with lag features and recursive forecasting
+- **Time Period**: 1820 – 2025
+- **Objective**: Test whether solar maximums correlate with increased global conflict and whether strong economic growth acts as a stabilizing factor.
+- **Approach**: Custom dataset creation + Random Forest Regressor with lag features and recursive forecasting.
 
 ## 🛠️ Technologies Used
 - Python, Pandas, NumPy, Matplotlib, Seaborn
 - Scikit-Learn (Random Forest Regressor)
 - Feature Engineering: Lag features (`Sunspot_Lag1`, `War_Lag1`)
-- Techniques: EDA, Correlation Analysis, Model Comparison (RF vs XGBoost), Recursive Prediction
 
 ## 📊 Data Sources
 The dataset was **custom-built** by combining and aligning data from multiple reputable public sources:
@@ -22,14 +20,14 @@ The dataset was **custom-built** by combining and aligning data from multiple re
 - Global GDP per capita & growth — Maddison Project Database
 - Interstate War data — Correlates of War (COW) Project
 
-## 📊 Key Findings
+## 📈 Key Findings
 - Weak positive correlation between Sunspot Count and Active Wars (~0.10)
-- Negative correlation with Global GDP Growth (~-0.11) — suggesting economy acts as a stabilizer
-- Best performing model: Random Forest Regressor
+- Negative correlation with Global GDP Growth (~-0.11) — economy acts as a stabilizer
+- Best Model: Random Forest Regressor
 - Generated recursive forecast for 2004–2025
 
 ## 📚 References & Inspiration
-This project is heavily inspired by the research paper:
+This project draws heavy inspiration from:
 
 > **"Extraordinary Economic and Social Events Associated with the Solar Cycle Maximum"**  
 > by **Mikhail Gorbanev** (January 2025)  
@@ -43,10 +41,11 @@ This project is heavily inspired by the research paper:
  
 
 
-## 🚀 Key Learnings
-- Handling noisy, non-stationary, small-sample time series data
-- Importance of lag features in temporal prediction
-- Interdisciplinary application of ML (Astronomy + Economics + Political Science)
+
+## 🚀 Learnings
+- Created a custom time-series dataset from multiple heterogeneous sources
+- Handled non-stationary and noisy historical data
+- Applied lag features and recursive prediction techniques
 
 ---
 **Built by Ramya Prajapati**  
