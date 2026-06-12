@@ -16,6 +16,12 @@ An interdisciplinary project that investigates whether the ~11-year solar cycle 
 - Feature Engineering: Lag features (`Sunspot_Lag1`, `War_Lag1`)
 - Techniques: EDA, Correlation Analysis, Model Comparison (RF vs XGBoost), Recursive Prediction
 
+## 📊 Data Sources
+The dataset was **custom-built** by combining and aligning data from multiple reputable public sources:
+- Sunspot numbers — SIDC (Royal Observatory of Belgium)
+- Global GDP per capita & growth — Maddison Project Database
+- Interstate War data — Correlates of War (COW) Project
+
 ## 📊 Key Findings
 - Weak positive correlation between Sunspot Count and Active Wars (~0.10)
 - Negative correlation with Global GDP Growth (~-0.11) — suggesting economy acts as a stabilizer
